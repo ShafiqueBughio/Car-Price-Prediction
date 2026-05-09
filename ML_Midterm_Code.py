@@ -48,11 +48,6 @@ plt.show()
 sns.heatmap(df.corr(numeric_only=True), annot=True)
 plt.show()
 
-# Data Preprocessing
-# axis = 0 : remove row, axis = 1: remove column
-# inplace = true : Apply changes directly to original dataset
-
-df.drop(['brand'], axis=1, inplace=True)
 
 # Convert categorical → numeric
 # get_dummies() : It creates new columns for each category.
