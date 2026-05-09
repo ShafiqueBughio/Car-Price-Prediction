@@ -17,7 +17,7 @@ import seaborn as sns
 from google.colab import files
 uploaded = files.upload()
 
-df = pd.read_csv("cardekho_dataset.csv")
+df = pd.read_csv("usedCars_dataset.csv")
 
 print(df.head())  #Shows first 5 rows
 
